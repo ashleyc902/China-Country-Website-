@@ -1,4 +1,13 @@
+.container{display:flex;}
+#nav a{flex:1px; color:white; text-decoration: none; padding: 25px;}
+#banner img{flex:1px; padding: 30px;}
+#header{flex:10px; font-size:50px}
+
+
+
+
 body{background-color: black;}
 h1{color:white;}
 h4{color:white;}
 p{color:white}
+body{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
