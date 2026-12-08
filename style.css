@@ -1,6 +1,10 @@
 .container{display:flex;}
 .gallery{display:flex;}
 #nav a{flex:1px; color:white; text-decoration: none; padding: 40px; text-align: center; font-size: 30px;}
+#nav a:hover{background-color: rgba(168, 198, 216, 0.836); transition: 0.7s;}
+
+
+
 #banner img{flex:1px; padding: 40px; justify-content: center;}
 #header{flex:10px; font-size:50px}
 #paragraphs{padding:30px;}
