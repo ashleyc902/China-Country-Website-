@@ -7,10 +7,14 @@
 
 
 #banner img{flex:1px; padding: 40px; justify-content: center;}
+#languagebanner{justify-content: center; font-size: 70px; padding:10px;}
 #header{flex:10px; font-size:50px}
 #paragraphs{padding:30px;}
 #footer{justify-content: center;}
+#footertwo{justify-content: center;}
 #body{flex:1px; padding:10px;}
+#languagebody{padding:10px;}
+#chinafood{flex:1px; padding:10px;}
 .gallery img{flex:1; height:300px;}
 
 
@@ -22,7 +26,7 @@ h2{color:white; font-size: 35px;}
 h4{color:white;}
 p{color:white; font-size:30px}
 body{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
-li{color:white}
+li{color:white; font-size: 35px;}
 
 
 
