@@ -4,7 +4,9 @@
 #nav a{flex:1px; color:white; text-decoration: none; padding: 40px; text-align: center; font-size: 30px;}
 #nav a:hover{background-color: white; color:black; transition: 0.7s;}
 
-
+#historyinfo{padding:10px;}
+#historymiddle{padding:20px;}
+#languageinfo{padding:10px;}
 
 #banner img{flex:1px; padding: 40px; justify-content: center;}
 #languagebanner{justify-content: center; font-size: 70px; padding:10px;}
@@ -12,7 +14,7 @@
 #paragraphs{padding:30px;}
 #footer{justify-content: center;}
 #footertwo{justify-content: center;}
-#body{flex:1px; padding:10px;}
+#foodbody{padding:10px;}
 #languagebody{padding:10px;}
 #chinafood{flex:1px; padding:10px;}
 #culturebody{padding:10px}
