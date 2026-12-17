@@ -1,6 +1,6 @@
 .container{display:flex;}
 .textcontainer{display:flex;}
-.gallery{display:flex;}
+
 #nav a{flex:1px; color:white; text-decoration: none; padding: 40px; text-align: center; font-size: 30px;}
 #nav a:hover{background-color: white; color:black; transition: 0.7s;}
 
@@ -8,23 +8,25 @@
 #historymiddle{padding:20px;}
 #languageinfo{padding:10px;}
 
+#firstgallery img {width:100px; padding:10px;}
+
 #banner img{flex:1px; padding: 40px; justify-content: center;}
 #languagebanner{justify-content: center; font-size: 70px; padding:10px;}
 #header{flex:10px; font-size:50px}
 #paragraphs{padding:30px;}
 #footer{justify-content: center;}
 #footertwo{justify-content: center;}
-#foodbody{padding:10px;}
+#foodbody p{padding:15px;}
 #languagebody{padding:10px;}
-#chinafood{flex:1px; padding:10px;}
+#chinafood h1{flex:1px; padding:10px;}
 #culturebody{padding:10px}
 .gallery img{flex:1; height:300px;}
 
 #leftcultureimg{padding:10px;}
 #rightculturep{padding:10px;}
 
+#body p{padding:15px}
 
-.foodcontainer #foodgallery img{flex:1px;}
 
 body{background-color: black;}
 h1{color:white;}
@@ -38,7 +40,7 @@ li{color:white; font-size: 35px;}
 
 
 .textcontainer {
-  position: relative;
+  position:relative;
   width: 50%;
   max-width: 300px;
 }
@@ -46,12 +48,12 @@ li{color:white; font-size: 35px;}
 
 
 .image {
-  display: block;
+  display:block;
   width: 100%;
   height: auto;}
 
   .overlay {
-  position: absolute;
+  position:absolute;
   background-color:  rgba(0, 0, 0, 0.5);
   transition: .5s ease;
   opacity:0;
